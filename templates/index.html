@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block title %}Chat con el asistente italiano{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-8">
+    <div class="card shadow-sm">
+      <div class="card-header bg-danger text-white">
+        <h5 class="mb-0">Asistente virtual - Restaurante italiano</h5>
+        <small>Pregunta por el menú, reservas, recomendaciones, etc.</small>
+      </div>
+      <div
+        id="chat-container"
+        class="card-body"
+        style="max-height: 450px; overflow-y: auto;"
+      >
+        <!-- Mensajes se agregan por JS -->
+      </div>
+      <div class="card-footer">
+        <form id="chat-form" class="d-flex gap-2">
+          <input
+            type="text"
+            id="user-input"
+            class="form-control"
+            placeholder="Escribe tu pregunta..."
+            autocomplete="off"
+          />
+          <button type="submit" class="btn btn-danger">Enviar</button>
+        </form>
+        <small id="thinking" class="text-muted d-none"
+          >El asistente está pensando...</small
+        >
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

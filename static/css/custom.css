@@ -1,0 +1,9 @@
+/* static/css/custom.css */
+
+body {
+  background-image: radial-gradient(circle at top left, #ffe6d5 0, #ffffff 60%);
+}
+
+#chat-container {
+  background-color: #fffdf8;
+}
